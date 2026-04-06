@@ -1,0 +1,3 @@
+﻿id	dosage	name	taken	time
+2	1	Paracetamol		08:00 AM
+4	1	vitamin c	\0	9:00 AM

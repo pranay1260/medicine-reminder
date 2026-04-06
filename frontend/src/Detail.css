@@ -1,0 +1,227 @@
+/* Detail.css */
+.detail-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 24px 10px 24px;
+}
+
+.icon-btn {
+  background: white;
+  border: none;
+  font-size: 18px;
+  color: #111;
+  font-weight: 700;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0 40px 0;
+}
+
+.hero-emoji {
+  font-size: 120px;
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.1));
+}
+
+.detail-content {
+  background: white;
+  flex: 1;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  padding: 30px 24px 100px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 -10px 40px rgba(0,0,0,0.03);
+}
+
+.med-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+
+.med-desc {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.med-tags {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tag-after_breakfast { background: #e9e4ff; color: #6e59e2; }
+.tag-after_dinner { background: #ffe0e8; color: #ff5c8a; }
+.tag-before_lunch { background: #bfdbfe; color: #1e40af; }
+
+/* PROGRESS BAR */
+.progress-section {
+  margin-bottom: 25px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff8da1, #f48abf);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+/* STATS GRID */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: #fafafa;
+  border-radius: 16px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.stat-icon {
+  font-size: 20px;
+  margin-right: 12px;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: #999;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6b5ce7;
+}
+
+/* BUTTONS */
+.primary-btn {
+  width: 100%;
+  padding: 18px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #ff8da1, #f48abf);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(255,141,161,0.4);
+  transition: transform 0.2s;
+}
+
+.primary-btn:hover { transform: translateY(-2px); }
+
+.secondary-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 20px;
+  border: 2px solid #f48abf;
+  background: transparent;
+  color: #f48abf;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 18px;
+  color: #888;
+}
+
+/* TAKEN BADGE WITH TIME */
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.taken-badge-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.taken-badge {
+  background: #f0fdf4;
+  color: #16a34a;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.taken-at-time {
+  font-size: 10px;
+  color: #888;
+}
+
+/* TAGS */
+.tag-after_breakfast { background: #ede9ff; color: #6b5ce7; }
+.tag-after_lunch     { background: #dbeafe; color: #1d4ed8; }
+.tag-after_dinner    { background: #ffe4ec; color: #e11d48; }
+.tag-type            { background: #f5f5f5; color: #666; }
+.tag-dur             { background: #fff8e1; color: #b45309; }

@@ -4,8 +4,32 @@
   box-sizing: border-box;
 }
 
+body, input, button {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
 body {
-  font-family: 'Segoe UI', Arial, sans-serif;
-  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+  background: #f0f4f8; /* Soft background outside phone frame */
+  display: flex;
+  justify-content: center;
+  align-items: center;
   min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 414px; /* iPhone Pro Max width approx */
+  min-height: 100vh;
+  background: linear-gradient(160deg, #f0f7ff 0%, #fff0f5 20%, #ffffff 40%, #ffffff 100%);
+  box-shadow: 0 0 40px rgba(0,0,0,0.08);
+  position: relative;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  width: 0px;
 }
